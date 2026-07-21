@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Logs
+pipeline.log
+
+# VS Code
+.vscode/
+
+# Environment
+.env
+
+# OS files
+Thumbs.db
+.DS_Store

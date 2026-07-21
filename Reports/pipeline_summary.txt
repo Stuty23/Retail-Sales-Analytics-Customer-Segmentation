@@ -1,0 +1,20 @@
+============================================================
+RETAIL SALES ANALYTICS PIPELINE REPORT
+============================================================
+
+Total Orders : 9994
+Unique Customers : 793
+Total Sales : $2,297,200.86
+Total Profit : $286,397.02
+Average Discount : 0.16
+
+Customer Segments
+------------------------------
+Loyal Customers : 225
+Lost : 119
+Champions : 106
+Potential Loyalists : 89
+At Risk : 80
+Others : 76
+Promising : 57
+Cannot Lose Them : 41
